@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="80%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bg4)"/>
+  <rect width="1280" height="640" fill="url(#glow4)"/>
+
+  <!-- Decorative grid dots -->
+  <g fill="#60a5fa" opacity="0.15">
+    <circle cx="100" cy="100" r="2"/>
+    <circle cx="160" cy="100" r="2"/>
+    <circle cx="220" cy="100" r="2"/>
+    <circle cx="100" cy="160" r="2"/>
+    <circle cx="160" cy="160" r="2"/>
+    <circle cx="100" cy="220" r="2"/>
+    <circle cx="1180" cy="540" r="2"/>
+    <circle cx="1120" cy="540" r="2"/>
+    <circle cx="1060" cy="540" r="2"/>
+    <circle cx="1180" cy="480" r="2"/>
+    <circle cx="1120" cy="480" r="2"/>
+    <circle cx="1180" cy="420" r="2"/>
+  </g>
+
+  <!-- Image-to-PPTX flow illustration right side -->
+  <g transform="translate(780, 180)">
+    <!-- Input image -->
+    <rect x="0" y="60" width="140" height="180" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+    <text x="70" y="160" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">image.png</text>
+    <text x="70" y="180" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="11">screenshot</text>
+    <text x="70" y="50" text-anchor="middle" fill="#60a5fa" font-family="-apple-system, sans-serif" font-size="14" font-weight="bold">INPUT</text>
+
+    <!-- Arrow 1 -->
+    <line x1="160" y1="150" x2="200" y2="150" stroke="#60a5fa" stroke-width="3" marker-end="url(#arrow4)"/>
+    <defs>
+      <marker id="arrow4" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#60a5fa"/>
+      </marker>
+    </defs>
+
+    <!-- OCR/Process -->
+    <rect x="210" y="80" width="140" height="140" rx="8" fill="#0e7490" opacity="0.3" stroke="#34d399" stroke-width="2"/>
+    <text x="280" y="140" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="14" font-weight="bold">OCR</text>
+    <text x="280" y="160" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="11">+ schema</text>
+    <text x="280" y="60" text-anchor="middle" fill="#34d399" font-family="-apple-system, sans-serif" font-size="14" font-weight="bold">PROCESS</text>
+
+    <!-- Arrow 2 -->
+    <line x1="370" y1="150" x2="410" y2="150" stroke="#34d399" stroke-width="3" marker-end="url(#arrow4)"/>
+
+    <!-- Output PPTX -->
+    <rect x="420" y="60" width="140" height="180" rx="8" fill="#1e3a8a" stroke="#34d399" stroke-width="2"/>
+    <text x="490" y="140" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="14">output.pptx</text>
+    <text x="490" y="160" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="11">24 native</text>
+    <text x="490" y="180" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="11">shapes</text>
+    <text x="490" y="50" text-anchor="middle" fill="#34d399" font-family="-apple-system, sans-serif" font-size="14" font-weight="bold">EDITABLE</text>
+  </g>
+
+  <!-- Title -->
+  <text x="80" y="240" fill="#ffffff" font-family="-apple-system, Segoe UI, sans-serif" font-size="72" font-weight="800">img2ppt</text>
+  <text x="80" y="320" fill="url(#accent4)" font-family="-apple-system, Segoe UI, sans-serif" font-size="72" font-weight="800">native</text>
+
+  <!-- Subtitle -->
+  <text x="80" y="380" fill="#cbd5e1" font-family="-apple-system, Segoe UI, sans-serif" font-size="22" font-weight="400">Image to editable native PPTX</text>
+
+  <!-- Tag pills -->
+  <g transform="translate(80, 440)">
+    <rect x="0" y="0" width="120" height="36" rx="18" fill="#60a5fa" opacity="0.15" stroke="#60a5fa" stroke-width="1"/>
+    <text x="60" y="24" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-size="14">shape route</text>
+
+    <rect x="135" y="0" width="100" height="36" rx="18" fill="#34d399" opacity="0.15" stroke="#34d399" stroke-width="1"/>
+    <text x="185" y="24" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="14">OCR</text>
+
+    <rect x="250" y="0" width="80" height="36" rx="18" fill="#f472b6" opacity="0.15" stroke="#f472b6" stroke-width="1"/>
+    <text x="290" y="24" text-anchor="middle" fill="#f472b6" font-family="monospace" font-size="14">MIT</text>
+  </g>
+
+  <!-- Footer credit -->
+  <text x="80" y="560" fill="#64748b" font-family="monospace" font-size="14">github.com/a18159239284/img2ppt-native</text>
+</svg>
