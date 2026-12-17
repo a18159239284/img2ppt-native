@@ -1,0 +1,302 @@
+[
+  {
+    "element": "*",
+    "kind": "font_matched",
+    "detail": "Microsoft YaHei Bold · 得分 0.4125 · 用 8 块投票",
+    "ask": "字体为渲染比对自动识别；若原图用了候选列表外的字体，需人工指定 font_name",
+    "scores": {
+      "Microsoft YaHei (msyh.ttc)": 0.3626,
+      "Microsoft YaHei Bold (msyhbd.ttc)": 0.4125,
+      "Microsoft YaHei Light (msyhl.ttc)": 0.2734,
+      "DengXian (Deng.ttf)": 0.2779,
+      "DengXian Bold (Dengb.ttf)": 0.3554,
+      "SimHei (simhei.ttf)": 0.3435,
+      "SimSun (simsun.ttc)": 0.2534,
+      "KaiTi (simkai.ttf)": 0.1962,
+      "FangSong (simfang.ttf)": 0.2055,
+      "Noto Sans SC (NotoSansSC-VF.ttf)": 0.2349
+    }
+  },
+  {
+    "element": "*",
+    "kind": "ocr_typo_risk",
+    "detail": "共 48 个文字块",
+    "ask": "OCR 对低分辨率截图有错字率（如「优势」识别成「新劳」），必须对照原图逐块核对文字内容"
+  },
+  {
+    "element": "*",
+    "kind": "shape_demoted_to_picture",
+    "detail": "降级 69 个低置信小 shape 为贴图，其中 58 个因压在文字上被丢弃",
+    "ask": "确认剩余贴图确实是图标/插画，而非文字笔画碎片"
+  },
+  {
+    "element": "*",
+    "kind": "shape_fragments_dropped",
+    "detail": "丢弃 74 个落在图形内部的色块碎片",
+    "ask": "确认这些碎片确实属于插画/Logo，而非独立元素"
+  },
+  {
+    "element": "text_001",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8609 text=体系落地！以经营改善牵引能力建设，以能力建设支撑持续增长",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_002",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.6102 text=Boso博硕",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_003",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8462 text=咨询升维培训AI焕新赋能",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_005",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7797 text=经营诊断",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_006",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7004 text=策略共创",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_007",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7454 text=组织穿透",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_008",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7885 text=实战改善",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_009",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7969 text=能力内生",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_010",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.6625 text=博硕",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_011",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7994 text=专业支撑",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_012",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8604 text=从收入偏差追溯业务、组织与",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_013",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8074 text=明确目标客群、专项打法与改",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_014",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8891 text=将省公司策略转化为岗位任务",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_016",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8006 text=带教属地骨干，逐步独立组织",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_017",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7682 text=能力短板",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_018",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7497 text=善计划",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_019",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7977 text=与工作标准",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_020",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8184 text=化工具与机制",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_021",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.6708 text=经营改善",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_022",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7718 text=经营目标",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_023",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7775 text=数据诊断",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_024",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7989 text=短板识别",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_025",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7975 text=能力诊断",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_026",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7689 text=标准共创",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_027",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7895 text=分层赋能",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_028",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8548 text=七项经营专项",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_029",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7843 text=经营改善",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_030",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7977 text=能力建设",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_031",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.881 text=培推队伍运营实践",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_032",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8837 text=解决当下经营问题",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_033",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8755 text=提升持续经营能力",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_034",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8688 text=以实战育队伍，以带教促落地",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_035",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7906 text=成效验证",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_036",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7992 text=独立作业",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_037",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7959 text=专项攻坚",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_038",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7975 text=策略共创",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_039",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7579 text=经验复制",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_040",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7988 text=实战带教",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_041",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8622 text=经营问题定方向一→专项任务练队伍→培推带教到一线一→经营结果验能力",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_042",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7771 text=经营有改善",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_043",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.7679 text=体系能运转",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_044",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8264 text=队伍能接续",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_045",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.8678 text=客户、收入及重点经营指标改善",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  },
+  {
+    "element": "text_048",
+    "kind": "ocr_low_confidence",
+    "detail": "conf=0.794 text=以经营问题牵引专项以专实战锻炼队伍，以队伍能力推动经营改善，以经营成效检验体系运",
+    "ask": "OCR 置信度低，逐字核对原文（中文易错字）"
+  }
+]

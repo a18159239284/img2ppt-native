@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-13 13:20:43",
+  "source_root": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev",
+  "target_dir": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\baseline\\original_artifacts",
+  "records": [
+    {
+      "rel": "examples/demo_红白版.png",
+      "saved_as": "demo_红白版.png",
+      "size": 208408,
+      "mtime": "2026-08-06 16:49:36",
+      "md5_source": "ec1395a6f03d262eedb67bd1a0f6fbb5",
+      "md5_copy": "ec1395a6f03d262eedb67bd1a0f6fbb5",
+      "copy_ok": true,
+      "status": "OK"
+    },
+    {
+      "rel": "examples/outputs_demo/demo_v2_红白版.png",
+      "saved_as": "demo_v2_红白版.png",
+      "size": 95424,
+      "mtime": "2026-08-06 17:46:03",
+      "md5_source": "6e036f278e21c30023857ba6697926d2",
+      "md5_copy": "6e036f278e21c30023857ba6697926d2",
+      "copy_ok": true,
+      "status": "OK"
+    },
+    {
+      "rel": "examples/outputs_demo/demo_v2_红白版.pptx",
+      "saved_as": "demo_v2_红白版.pptx",
+      "size": 30508,
+      "mtime": "2026-08-06 17:57:21",
+      "md5_source": "3702a7f8966822ec28978820a450030e",
+      "md5_copy": "3702a7f8966822ec28978820a450030e",
+      "copy_ok": true,
+      "status": "OK"
+    },
+    {
+      "rel": "examples/outputs_demo/demo_红白版.pptx",
+      "saved_as": "demo_红白版.pptx",
+      "size": 32536,
+      "mtime": "2026-08-06 16:50:48",
+      "md5_source": "86c699c4d044ad0b30fd840c18aac5ff",
+      "md5_copy": "86c699c4d044ad0b30fd840c18aac5ff",
+      "copy_ok": true,
+      "status": "OK"
+    }
+  ]
+}

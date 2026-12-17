@@ -1,0 +1,81 @@
+{
+  "background_hex": "FEFFFF",
+  "k": 10,
+  "method": "kmeans",
+  "colors": [
+    {
+      "hex": "016FC0",
+      "cluster_hex": "0270C0",
+      "ratio": 0.185309,
+      "pixel_count": 408232,
+      "is_background": false
+    },
+    {
+      "hex": "C8E7FF",
+      "cluster_hex": "C7E6FE",
+      "ratio": 0.100162,
+      "pixel_count": 220656,
+      "is_background": false
+    },
+    {
+      "hex": "FFBF00",
+      "cluster_hex": "F8BC05",
+      "ratio": 0.024358,
+      "pixel_count": 53660,
+      "is_background": false
+    },
+    {
+      "hex": "000000",
+      "cluster_hex": "050404",
+      "ratio": 0.023463,
+      "pixel_count": 51688,
+      "is_background": false
+    },
+    {
+      "hex": "D9D9D9",
+      "cluster_hex": "D7D3CE",
+      "ratio": 0.018854,
+      "pixel_count": 41536,
+      "is_background": false
+    },
+    {
+      "hex": "C00000",
+      "cluster_hex": "C50D08",
+      "ratio": 0.01494,
+      "pixel_count": 32912,
+      "is_background": false
+    },
+    {
+      "hex": "9E9E9E",
+      "cluster_hex": "9A9796",
+      "ratio": 0.014613,
+      "pixel_count": 32192,
+      "is_background": false
+    },
+    {
+      "hex": "7AB5DE",
+      "cluster_hex": "73B5E4",
+      "ratio": 0.013861,
+      "pixel_count": 30536,
+      "is_background": false
+    },
+    {
+      "hex": "4A4949",
+      "cluster_hex": "484D54",
+      "ratio": 0.010074,
+      "pixel_count": 22192,
+      "is_background": false
+    },
+    {
+      "hex": "FFFF00",
+      "cluster_hex": "FCFD02",
+      "ratio": 0.008469,
+      "pixel_count": 18656,
+      "is_background": false
+    }
+  ],
+  "notes": [
+    "原始聚类数 12，保留 10（面积占比 ≥ 0.0015）",
+    "hex = 区域内精确众数色（还原用）；cluster_hex = 聚类中心（分割用）"
+  ]
+}

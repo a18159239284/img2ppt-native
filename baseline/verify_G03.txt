@@ -1,0 +1,41 @@
+# 阶段0 · 任务4.5 Golden Set 基线 · 原版 verify_pptx.py 运行记录
+# 样本名称   : G03 · 镜头类型页
+# 输入文件   : C:\Users\a1815\WorkBuddy\2026-08-09-20-31-45\lens-type-ppt\output\lens_type.pptx
+# 输入 md5   : 0e7f2a1b1c7925d886dc55e72f6cdf0f
+# 输入大小   : 416798 B
+# 输入修改时间: 2026-08-09 20:40:43
+# 运行命令   : C:\Users\a1815\.workbuddy\binaries\python\versions\3.13.12\python.exe C:\Users\a1815\WorkBuddy\img2ppt-native-v4-dev\verify_pptx.py C:\Users\a1815\WorkBuddy\2026-08-09-20-31-45\lens-type-ppt\output\lens_type.pptx
+# 解释器     : C:\Users\a1815\.workbuddy\binaries\python\versions\3.13.12\python.exe
+# verify 脚本: C:\Users\a1815\WorkBuddy\img2ppt-native-v4-dev\verify_pptx.py (md5=b1f2d14edc72e555134ce84dfa9c8855, 未修改)
+# 运行时间   : 2026-12-13 13:23:59
+# 耗时       : 0.323 s
+#
+# ---------------- BEGIN STDOUT ----------------
+📊 L1 结构统计：slides=1 shapes=64 text=46 pictures=17
+🧩 L5 组件白名单：检测到 4 种 shape_type
+   ✅ TEXT_BOX (17): 36
+   ✅ PICTURE (13): 17
+   ✅ AUTO_SHAPE (1): 10
+   ✅ TABLE (19): 1
+🖼️  L6 原生覆盖率：Picture 超 30% 页面宽度 0 处（应 0）
+📋 L7 表格结构：检测到 Table ✅
+📦 L9 组层级：⚠️ 所有图形散落顶层，建议 group_elements() 打包
+🎨 L2 色值白名单：4 种
+   ✅ #1A5B8C
+   ✅ #232323
+   ✅ #5F5F5F
+   ✅ #FFFFFF
+🧱 L3 容器样式：红色填充 0 处 | 红色边框 0 处
+📐 L4 文本排版：margin 档位 2 种；非左对齐段落 36 处；textbox 46 个
+   margin 抽样：L=91440 R=91440
+
+🟢 校验完成 ✅
+# ----------------- END STDOUT -----------------
+
+# ---------------- BEGIN STDERR ----------------
+
+# ----------------- END STDERR -----------------
+
+# ================= 结果 =================
+# EXIT_CODE = 0
+# 是否成功  = 是

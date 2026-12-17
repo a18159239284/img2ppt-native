@@ -1,139 +1,89 @@
-# img2ppt-native
+# img2ppt-native V4.1 · 快速上手
 
-> 图片 → 全原生可编辑 PPTX —— Shape 路线为王，每个元素独立可选可改
+把**截图 / 方案图 / 设计稿**转成**可编辑的原生 PPT**。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![python-pptx](https://img.shields.io/badge/python--pptx-required-blue.svg)]()
-
-你是不是也遇到过：**AI 生成了一张很棒的 PPT 截图，但想改一个字 / 改个颜色都改不了**——因为它是 PNG 嵌在 PPT 里。
-
-`img2ppt-native` 解决的就是这个：`方案图 / 截图 / 设计稿 → 全原生可编辑 PPTX`。
-
-**核心差异**：不是"图嵌入 PPT"，而是**把图里的色块 / 标题框 / 图标 / 文字全部重新画成 PPT 的 native shape**，每个元素都是真的可点可选可改。
-
----
-
-## ✨ 核心卖点
-
-| 维度 | 一键抠图路线（其他） | img2ppt-native（shape 路线） |
-|---|---|---|
-| 字能不能改 | ❌ 改了变图片 | ✅ 真的文字框 |
-| 颜色能不能换 | ❌ 颜色锁死 | ✅ 改色块 shape |
-| 元素能不能删 | ❌ 一改整个糊 | ✅ 单独删 |
-| 适合内容 | 照片 / 复杂插画 | **色块 / 图标 / 标题框密集稿** |
-| 速度 | 快（5 秒） | 慢（30-60 秒） |
-
-**选型一句话**：图里**色块/图标/标题框/边框**多 → 用 img2ppt-native；图里**实拍照片/复杂插画**多 → 用截图嵌入即可。
-
----
-
-## 🚀 快速开始
+## 1. 装依赖
 
 ```bash
-git clone https://github.com/a18159239284/img2ppt-native.git
-cd img2ppt-native
-
-pip install python-pptx pillow
-
-# 跑示例（红白版 demo）
-python examples/build_demo.py
-# → examples/outputs_demo/demo_v2_红白版.pptx
+pip install -r requirements.txt
 ```
 
-打开就能改——每个文字 / 色块都是独立 shape：
+⚠️ OCR 必须分两步装（直接装会卡依赖解析，实测 14 分钟无结果）：
 
-```
-$ python scripts/run_deckweaver.py examples/demo_红白版.png --output out.pptx
-[1/4] OCR 识别 ... ✓ (12 个 text block, 8 个 region)
-[2/4] 推断 page schema ... ✓ (title + 4-col cards layout)
-[3/4] 重建 native shapes ... ✓ (24 shapes)
-[4/4] 校验 6 件套 ... ✓ (字体/对齐/颜色/层级/命名/兼容)
-→ out.pptx (247 KB, 16:9, 24 shapes)
+```bash
+pip install rapidocr-onnxruntime --no-deps
+pip install pyclipper shapely
 ```
 
----
+另需 **LibreOffice**（渲染校验用）：
+`C:\Program Files\LibreOffice\program\soffice.exe`
 
-## 🧠 工作流
+## 2. 三段式用法
 
-```
-┌────────────┐    ┌────────────┐    ┌────────────┐    ┌────────────┐
-│  原图 PNG  │ →  │ OCR 识别   │ →  │ 推断 schema│ →  │ python-pptx│
-│  / JPG     │    │ (PaddleOCR │    │ (颜色/字体 │    │ 重建 native│
-└────────────┘    │  / Tesseract)│    │  / 布局)   │    │ shape      │
-                  └────────────┘    └────────────┘    └────────────┘
-```
+```bash
+# ① 自动分析 → Schema 草稿 + 标注图 + 待补清单
+python img2ppt.py analyze 图.jpg
 
----
+# ② 按 gaps.json 补 Schema（AI 或人工）
+#    - OCR 错字逐条核对
+#    - 低置信形状确认类型
+#    - Logo 判定（自动层认不出艺术字，会当普通文字）
+#    仓库自带示范：_correct_g10.py（工程根目录），照它的模式写你的校对脚本
 
-## 🎯 适用场景
+# ③ 渲染（--ref 传原图才跑双指标门禁；--corrected 声明已校对）
+python img2ppt.py build output/图/schema.json --out result.pptx \
+    --ref 图.jpg --corrected
 
-- **AI 生成的设计稿** → 客户要能改字改色
-- **截图 / 方案图** → 老板要能复制粘贴到自己模板
-- **历史手稿 PPT** → 数字化重画，字色都能调
-- **微信截图 / 朋友圈截图** → 二次创作
-
----
-
-## 📁 目录结构
-
-```
-img2ppt-native/
-├── SKILL.md                   # 完整技能说明（触发词、限制、调优）
-├── scripts/
-│   ├── run_deckweaver.py      # 主入口
-│   ├── 05_split_background.py # 背景 / 前景分离
-│   ├── 06_extract_photos.py   # 照片场景兜底（cv2 可选）
-│   ├── annotate_preview.py    # OCR 标注预览
-│   └── paddleocr_shim.py      # OCR 适配层
-├── ppt_styles.py              # 主题自适应（颜色 / 字体）
-├── verify_pptx.py             # 6 件套校验
-├── references/
-│   ├── page-schema.md
-│   └── troubleshooting.md
-├── examples/
-│   ├── build_demo.py
-│   ├── demo_红白版.png
-│   └── outputs_demo/
-│       ├── demo_红白版.png
-│       ├── demo_v2_红白版.png
-│       └── demo_v2_红白版.pptx
-└── LICENSE
+# ④（可选）自动校准闭环
+python img2ppt.py refine output/图/schema.json --ref 图.jpg --rounds 4
 ```
 
----
+**第②步不能跳**：自动层保证不了 OCR 不错字
+（实测「优势」识别成「新劳」、序号「4、」整个漏掉）。
 
-## 🛡️ 设计原则
+赶时间可用 `python img2ppt.py auto 图.jpg --out x.pptx`，
+但产物会标记为**未经校对**。
 
-1. **shape 路线为王**：ocr 出的每个元素都重建为独立 shape，**绝不退化为图片嵌入**
-2. **图像工具链可选**：照片场景可降级为图片嵌入（`06_extract_photos.py`，需 cv2）
-3. **主题自适应**：自动识别主色板，不强加字体
-4. **六件套校验**：字体 / 对齐 / 颜色 / 层级 / 命名 / 兼容性，输出前自动校验
+## 3. 产物说明
 
----
+| 文件 | 内容 |
+|---|---|
+| `*.schema.json` | 结构化描述（元素、坐标、颜色、文字） |
+| `*.gaps.json` | **必须人工处理**的清单 |
+| `*.annotate.png` | 标注预览图（绿框=色块，蓝框=文字，红框=图形） |
+| `graphics/` | 从原图裁切的插画 / Logo |
+| `*.palette.json` | 页面色板 |
 
-## 🆚 为什么不直接用截图嵌入？
+## 4. 能力边界与验收标准（先看这个再提需求）
 
-| 场景 | 截图嵌入 | img2ppt-native |
+| 指标 | 实测值 | 门禁 |
 |---|---|---|
-| 一次性看图 | ✅ 更快 | ❌ 没必要 |
-| 客户要改字 | ❌ 改不了 | ✅ 改 |
-| 二次创作 | ❌ 要重新画 | ✅ 直接改 |
-| 跟团队协作 | ❌ 改不了 | ✅ 改 |
-| 归档 5 年后看 | ⚠️ 字体过时 | ✅ 可重新设 |
+| 结构还原度（非文字区差异率） | **9.63%** | ✅ 卡，阈值 < 10% |
+| 文本待确认项 | 0/17（校对后） | ✅ 卡，必须清零 |
+| 文字区差异率 | 52.7% | ℹ️ 不卡（物理上限） |
+| SSIM | 0.554 | ℹ️ 不卡（仅参考） |
 
----
+**文字区差异是「可编辑」这个前提的物理上限，不是 bug**：
 
-## 📦 依赖
+- 可编辑文本框的字距由排版引擎决定，无法逐字定位
+- 实测字体识别正确、字号也对时，逐块 IoU 上限仅 **0.29–0.35**
 
-- Python 3.8+
-- `python-pptx`（必）
-- `pillow`（必）
-- `paddleocr` / `pytesseract`（OCR 二选一）
-- `opencv-python`（可选，照片场景兜底）
+所以准确的能力表述是：
+**「结构 1:1 复刻 + 文字内容 1:1（校对后）+ 文字排版接近但非像素级」**。
 
----
+要像素级完全一致只能整页贴图 —— 那就不可编辑了。
 
-## 📄 License
+**别拿整体 SSIM 当验收标准**：0.88 的阈值与 0.55 的物理上限自相矛盾，
+卡它要么永远报错、要么放水。V4.1 起改双指标，见 `vision/gate.py`。
 
-MIT — 见 [LICENSE](LICENSE)。
+## 5. 验证
+
+```bash
+python -m pytest tests/ -q      # 590 项
+```
+
+## 6. 已知局限
+
+- 字体只从候选列表识别，列表外的识别不出来（需人工指定 `font_name`）
+- PowerPoint COM 校验不可用（`pywin32` 装不上），视觉校验用 LibreOffice
+- L2/L3/L5/L6 规则仍冻结旧项目口径，待去项目化重构

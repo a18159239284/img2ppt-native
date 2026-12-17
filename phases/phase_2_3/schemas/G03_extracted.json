@@ -1,0 +1,1291 @@
+{
+  "schema_version": "v4.0",
+  "unit": "emu",
+  "canvas": {
+    "width_emu": 12801600,
+    "height_emu": 5627370,
+    "mode": "custom",
+    "fit_mode": null,
+    "padding_emu": null
+  },
+  "source": {
+    "width_px": 12801600,
+    "height_px": 5627370,
+    "dpi": null,
+    "dpi_basis": "not_applicable",
+    "path": null
+  },
+  "elements": [
+    {
+      "id": "table_001",
+      "type": "table",
+      "bbox_emu": [
+        660196,
+        0,
+        12070079,
+        4235498
+      ],
+      "z_index": 0,
+      "confidence": 1.0,
+      "name": "Table 1",
+      "table_data": [
+        [
+          "镜头类型",
+          "用途",
+          "示例画面",
+          "拍摄要点"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_col_widths_emu": [
+        1500530,
+        2620670,
+        4300423,
+        3648456
+      ],
+      "table_style": {
+        "primary_dark": "1A5B8C",
+        "head_font_size": 14.0,
+        "head_text_color": "FFFFFF"
+      },
+      "table_row_heights_emu": [
+        307238,
+        980236,
+        980236,
+        987552,
+        980236
+      ]
+    },
+    {
+      "id": "round_rect_002",
+      "type": "round_rect",
+      "bbox_emu": [
+        1172718,
+        398678,
+        384048,
+        384048
+      ],
+      "z_index": 1,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rounded Rectangle 2"
+    },
+    {
+      "id": "text_003",
+      "type": "text",
+      "bbox_emu": [
+        1172718,
+        398678,
+        384048,
+        384048
+      ],
+      "z_index": 2,
+      "confidence": 1.0,
+      "content": "01",
+      "font_size_pt": 18,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 3",
+      "content_bbox_emu": [
+        1231392,
+        435254,
+        266700,
+        310896
+      ]
+    },
+    {
+      "id": "picture_004",
+      "type": "picture",
+      "bbox_emu": [
+        1172718,
+        819302,
+        384048,
+        384048
+      ],
+      "z_index": 3,
+      "confidence": 1.0,
+      "name": "Picture 4",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_001_Picture_4.png"
+    },
+    {
+      "id": "text_005",
+      "type": "text",
+      "bbox_emu": [
+        705916,
+        940003,
+        1409090,
+        292608
+      ],
+      "z_index": 4,
+      "confidence": 1.0,
+      "content": "全景",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 5",
+      "content_bbox_emu": [
+        1286636,
+        1000582,
+        247650,
+        171450
+      ]
+    },
+    {
+      "id": "text_006",
+      "type": "text",
+      "bbox_emu": [
+        2183587,
+        352958,
+        2574950,
+        888796
+      ],
+      "z_index": 5,
+      "confidence": 1.0,
+      "content": "交代环境、会议室布局\n体现双方位置与氛围",
+      "font_size_pt": 11,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 6",
+      "content_bbox_emu": [
+        2220163,
+        606856,
+        2501798,
+        381000
+      ]
+    },
+    {
+      "id": "picture_007",
+      "type": "picture",
+      "bbox_emu": [
+        4804257,
+        236509,
+        4254703,
+        1121694
+      ],
+      "z_index": 6,
+      "confidence": 1.0,
+      "name": "photo_01",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_002_photo_01.png"
+    },
+    {
+      "id": "text_008",
+      "type": "text",
+      "bbox_emu": [
+        9100108,
+        398678,
+        3557016,
+        797356
+      ],
+      "z_index": 7,
+      "confidence": 1.0,
+      "content": "• 展示会议室整体环境与座位布局\n• 交代双方角色与距离关系\n• 可作为开场或转场镜头",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 8",
+      "content_bbox_emu": [
+        9136684,
+        540181,
+        3483864,
+        514350
+      ]
+    },
+    {
+      "id": "round_rect_009",
+      "type": "round_rect",
+      "bbox_emu": [
+        1172718,
+        1378915,
+        384048,
+        384048
+      ],
+      "z_index": 8,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rounded Rectangle 9"
+    },
+    {
+      "id": "text_010",
+      "type": "text",
+      "bbox_emu": [
+        1172718,
+        1378915,
+        384048,
+        384048
+      ],
+      "z_index": 9,
+      "confidence": 1.0,
+      "content": "02",
+      "font_size_pt": 18,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 10",
+      "content_bbox_emu": [
+        1231392,
+        1415491,
+        266700,
+        310896
+      ]
+    },
+    {
+      "id": "picture_011",
+      "type": "picture",
+      "bbox_emu": [
+        1172718,
+        1799539,
+        384048,
+        384048
+      ],
+      "z_index": 10,
+      "confidence": 1.0,
+      "name": "Picture 11",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_003_Picture_11.png"
+    },
+    {
+      "id": "text_012",
+      "type": "text",
+      "bbox_emu": [
+        705916,
+        1920240,
+        1409090,
+        292608
+      ],
+      "z_index": 11,
+      "confidence": 1.0,
+      "content": "客户特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 12",
+      "content_bbox_emu": [
+        1162811,
+        1980819,
+        495300,
+        171450
+      ]
+    },
+    {
+      "id": "text_013",
+      "type": "text",
+      "bbox_emu": [
+        2183587,
+        1333195,
+        2574950,
+        888796
+      ],
+      "z_index": 12,
+      "confidence": 1.0,
+      "content": "表现客户质疑、犹豫、\n皱眉、打量、翻资料等",
+      "font_size_pt": 11,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 13",
+      "content_bbox_emu": [
+        2220163,
+        1587093,
+        2501798,
+        381000
+      ]
+    },
+    {
+      "id": "picture_014",
+      "type": "picture",
+      "bbox_emu": [
+        4804257,
+        1224482,
+        4254703,
+        1106222
+      ],
+      "z_index": 13,
+      "confidence": 1.0,
+      "name": "photo_02",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_004_photo_02.png"
+    },
+    {
+      "id": "text_015",
+      "type": "text",
+      "bbox_emu": [
+        9100108,
+        1378915,
+        3557016,
+        797356
+      ],
+      "z_index": 14,
+      "confidence": 1.0,
+      "content": "• 捕捉真实表情与情绪反应\n• 适当拍摄翻资料、手势、打断等动作\n• 突出客户关注点与痛点",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 15",
+      "content_bbox_emu": [
+        9136684,
+        1520418,
+        3483864,
+        514350
+      ]
+    },
+    {
+      "id": "round_rect_016",
+      "type": "round_rect",
+      "bbox_emu": [
+        1172718,
+        2373782,
+        384048,
+        384048
+      ],
+      "z_index": 15,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rounded Rectangle 16"
+    },
+    {
+      "id": "text_017",
+      "type": "text",
+      "bbox_emu": [
+        1172718,
+        2373782,
+        384048,
+        384048
+      ],
+      "z_index": 16,
+      "confidence": 1.0,
+      "content": "03",
+      "font_size_pt": 18,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 17",
+      "content_bbox_emu": [
+        1231392,
+        2410358,
+        266700,
+        310896
+      ]
+    },
+    {
+      "id": "picture_018",
+      "type": "picture",
+      "bbox_emu": [
+        1172718,
+        2794406,
+        384048,
+        384048
+      ],
+      "z_index": 17,
+      "confidence": 1.0,
+      "name": "Picture 18",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_005_Picture_18.png"
+    },
+    {
+      "id": "text_019",
+      "type": "text",
+      "bbox_emu": [
+        705916,
+        2922422,
+        1409090,
+        292608
+      ],
+      "z_index": 18,
+      "confidence": 1.0,
+      "content": "客户经理特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 19",
+      "content_bbox_emu": [
+        1038986,
+        2983001,
+        742950,
+        171450
+      ]
+    },
+    {
+      "id": "text_020",
+      "type": "text",
+      "bbox_emu": [
+        2183587,
+        2328062,
+        2574950,
+        896112
+      ],
+      "z_index": 19,
+      "confidence": 1.0,
+      "content": "表现客户经理承接压力、\n解释方案、推进下一步",
+      "font_size_pt": 11,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 20",
+      "content_bbox_emu": [
+        2220163,
+        2585618,
+        2501798,
+        381000
+      ]
+    },
+    {
+      "id": "picture_021",
+      "type": "picture",
+      "bbox_emu": [
+        4804257,
+        2238478,
+        4254703,
+        1075279
+      ],
+      "z_index": 20,
+      "confidence": 1.0,
+      "name": "photo_03",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_006_photo_03.png"
+    },
+    {
+      "id": "text_022",
+      "type": "text",
+      "bbox_emu": [
+        9100108,
+        2373782,
+        3557016,
+        804672
+      ],
+      "z_index": 21,
+      "confidence": 1.0,
+      "content": "• 捕捉眼神交流、点头、倾听等细节\n• 表现专业、冷静、自信的状态\n• 突出方案讲解与引导动作",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 22",
+      "content_bbox_emu": [
+        9136684,
+        2518943,
+        3483864,
+        514350
+      ]
+    },
+    {
+      "id": "round_rect_023",
+      "type": "round_rect",
+      "bbox_emu": [
+        1172718,
+        3339388,
+        384048,
+        384048
+      ],
+      "z_index": 22,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rounded Rectangle 23"
+    },
+    {
+      "id": "text_024",
+      "type": "text",
+      "bbox_emu": [
+        1172718,
+        3339388,
+        384048,
+        384048
+      ],
+      "z_index": 23,
+      "confidence": 1.0,
+      "content": "04",
+      "font_size_pt": 18,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 24",
+      "content_bbox_emu": [
+        1231392,
+        3375964,
+        266700,
+        310896
+      ]
+    },
+    {
+      "id": "picture_025",
+      "type": "picture",
+      "bbox_emu": [
+        1172718,
+        3760012,
+        384048,
+        384048
+      ],
+      "z_index": 24,
+      "confidence": 1.0,
+      "name": "Picture 25",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_007_Picture_25.png"
+    },
+    {
+      "id": "text_026",
+      "type": "text",
+      "bbox_emu": [
+        705916,
+        3880713,
+        1409090,
+        292608
+      ],
+      "z_index": 25,
+      "confidence": 1.0,
+      "content": "资料/电脑/方案特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 26",
+      "content_bbox_emu": [
+        858011,
+        3941292,
+        1104900,
+        171450
+      ]
+    },
+    {
+      "id": "text_027",
+      "type": "text",
+      "bbox_emu": [
+        2183587,
+        3293668,
+        2574950,
+        888796
+      ],
+      "z_index": 26,
+      "confidence": 1.0,
+      "content": "展示方案内容、数据图表、\n试点计划等,增强真实感",
+      "font_size_pt": 11,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 27",
+      "content_bbox_emu": [
+        2220163,
+        3547566,
+        2501798,
+        381000
+      ]
+    },
+    {
+      "id": "picture_028",
+      "type": "picture",
+      "bbox_emu": [
+        4804257,
+        3239106,
+        4254703,
+        997921
+      ],
+      "z_index": 27,
+      "confidence": 1.0,
+      "name": "photo_04",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_008_photo_04.png"
+    },
+    {
+      "id": "text_029",
+      "type": "text",
+      "bbox_emu": [
+        9100108,
+        3339388,
+        3557016,
+        797356
+      ],
+      "z_index": 28,
+      "confidence": 1.0,
+      "content": "• 拍摄方案页、数据图、试点表等\n• 突出重点内容与关键数据\n• 可作为讲解时的辅助镜头",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": false,
+      "name": "TextBox 29",
+      "content_bbox_emu": [
+        9136684,
+        3480891,
+        3483864,
+        514350
+      ]
+    },
+    {
+      "id": "rect_030",
+      "type": "rect",
+      "bbox_emu": [
+        660082,
+        4267200,
+        5607367,
+        219456
+      ],
+      "z_index": 29,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rectangle 30"
+    },
+    {
+      "id": "text_031",
+      "type": "text",
+      "bbox_emu": [
+        660082,
+        4267200,
+        5607367,
+        219456
+      ],
+      "z_index": 30,
+      "confidence": 1.0,
+      "content": "拍摄建议",
+      "font_size_pt": 12,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 31",
+      "content_bbox_emu": [
+        751522,
+        4358640,
+        609600,
+        36576
+      ]
+    },
+    {
+      "id": "picture_032",
+      "type": "picture",
+      "bbox_emu": [
+        1175837,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 31,
+      "confidence": 1.0,
+      "name": "Picture 32",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_009_Picture_32.png"
+    },
+    {
+      "id": "text_033",
+      "type": "text",
+      "bbox_emu": [
+        660082,
+        4898136,
+        1360693,
+        201168
+      ],
+      "z_index": 32,
+      "confidence": 1.0,
+      "content": "多机位拍摄",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 33",
+      "content_bbox_emu": [
+        1030866,
+        4934712,
+        619125,
+        128016
+      ]
+    },
+    {
+      "id": "text_034",
+      "type": "text",
+      "bbox_emu": [
+        660082,
+        5117592,
+        1360693,
+        219456
+      ],
+      "z_index": 33,
+      "confidence": 1.0,
+      "content": "建议 2-3 个机位丰富层次",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 34",
+      "content_bbox_emu": [
+        759403,
+        5155882,
+        1162050,
+        142875
+      ]
+    },
+    {
+      "id": "picture_035",
+      "type": "picture",
+      "bbox_emu": [
+        2591395,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 34,
+      "confidence": 1.0,
+      "name": "Picture 35",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_010_Picture_35.png"
+    },
+    {
+      "id": "text_036",
+      "type": "text",
+      "bbox_emu": [
+        2075640,
+        4898136,
+        1360693,
+        201168
+      ],
+      "z_index": 35,
+      "confidence": 1.0,
+      "content": "正反打结合",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 36",
+      "content_bbox_emu": [
+        2446424,
+        4934712,
+        619125,
+        128016
+      ]
+    },
+    {
+      "id": "text_037",
+      "type": "text",
+      "bbox_emu": [
+        2075640,
+        5117592,
+        1360693,
+        219456
+      ],
+      "z_index": 36,
+      "confidence": 1.0,
+      "content": "客户与经理交替拍摄",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 37",
+      "content_bbox_emu": [
+        2284499,
+        5155882,
+        942975,
+        142875
+      ]
+    },
+    {
+      "id": "picture_038",
+      "type": "picture",
+      "bbox_emu": [
+        4006953,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 37,
+      "confidence": 1.0,
+      "name": "Picture 38",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_011_Picture_38.png"
+    },
+    {
+      "id": "text_039",
+      "type": "text",
+      "bbox_emu": [
+        3491198,
+        4898136,
+        1360693,
+        201168
+      ],
+      "z_index": 38,
+      "confidence": 1.0,
+      "content": "适当推拉摇移",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 39",
+      "content_bbox_emu": [
+        3800069,
+        4934712,
+        742950,
+        128016
+      ]
+    },
+    {
+      "id": "text_040",
+      "type": "text",
+      "bbox_emu": [
+        3491198,
+        5117592,
+        1360693,
+        219456
+      ],
+      "z_index": 39,
+      "confidence": 1.0,
+      "content": "增强动态感避免单一视角",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 40",
+      "content_bbox_emu": [
+        3595282,
+        5155882,
+        1152525,
+        142875
+      ]
+    },
+    {
+      "id": "picture_041",
+      "type": "picture",
+      "bbox_emu": [
+        5422511,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 40,
+      "confidence": 1.0,
+      "name": "Picture 41",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_012_Picture_41.png"
+    },
+    {
+      "id": "text_042",
+      "type": "text",
+      "bbox_emu": [
+        4906756,
+        4898136,
+        1360693,
+        201168
+      ],
+      "z_index": 41,
+      "confidence": 1.0,
+      "content": "注意光线收音",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 42",
+      "content_bbox_emu": [
+        5215627,
+        4934712,
+        742950,
+        128016
+      ]
+    },
+    {
+      "id": "text_043",
+      "type": "text",
+      "bbox_emu": [
+        4906756,
+        5117592,
+        1360693,
+        219456
+      ],
+      "z_index": 42,
+      "confidence": 1.0,
+      "content": "画面清晰 声音清楚",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 43",
+      "content_bbox_emu": [
+        5153715,
+        5155882,
+        866775,
+        142875
+      ]
+    },
+    {
+      "id": "rect_044",
+      "type": "rect",
+      "bbox_emu": [
+        6267450,
+        4267200,
+        6454139,
+        219456
+      ],
+      "z_index": 43,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Rectangle 44"
+    },
+    {
+      "id": "text_045",
+      "type": "text",
+      "bbox_emu": [
+        6267450,
+        4267200,
+        6454139,
+        219456
+      ],
+      "z_index": 44,
+      "confidence": 1.0,
+      "content": "推荐组合拍摄方式",
+      "font_size_pt": 12,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "name": "TextBox 45",
+      "content_bbox_emu": [
+        6358890,
+        4358640,
+        1219200,
+        36576
+      ]
+    },
+    {
+      "id": "picture_046",
+      "type": "picture",
+      "bbox_emu": [
+        6667804,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 45,
+      "confidence": 1.0,
+      "name": "Picture 46",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_013_Picture_46.png"
+    },
+    {
+      "id": "text_047",
+      "type": "text",
+      "bbox_emu": [
+        6267450,
+        4898136,
+        1129893,
+        201168
+      ],
+      "z_index": 46,
+      "confidence": 1.0,
+      "content": "全景交代",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 47",
+      "content_bbox_emu": [
+        6584746,
+        4934712,
+        495300,
+        128016
+      ]
+    },
+    {
+      "id": "text_048",
+      "type": "text",
+      "bbox_emu": [
+        6267450,
+        5117592,
+        1129893,
+        219456
+      ],
+      "z_index": 47,
+      "confidence": 1.0,
+      "content": "建立场景",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 48",
+      "content_bbox_emu": [
+        6622846,
+        5155882,
+        419100,
+        142875
+      ]
+    },
+    {
+      "id": "arrow_049",
+      "type": "arrow",
+      "bbox_emu": [
+        7415631,
+        4632960,
+        164592,
+        128016
+      ],
+      "z_index": 48,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Right Arrow 49"
+    },
+    {
+      "id": "picture_050",
+      "type": "picture",
+      "bbox_emu": [
+        7998866,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 49,
+      "confidence": 1.0,
+      "name": "Picture 50",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_014_Picture_50.png"
+    },
+    {
+      "id": "text_051",
+      "type": "text",
+      "bbox_emu": [
+        7598511,
+        4898136,
+        1129893,
+        201168
+      ],
+      "z_index": 50,
+      "confidence": 1.0,
+      "content": "客户特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 51",
+      "content_bbox_emu": [
+        7915807,
+        4934712,
+        495300,
+        128016
+      ]
+    },
+    {
+      "id": "text_052",
+      "type": "text",
+      "bbox_emu": [
+        7598511,
+        5117592,
+        1129893,
+        219456
+      ],
+      "z_index": 51,
+      "confidence": 1.0,
+      "content": "提出质疑",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 52",
+      "content_bbox_emu": [
+        7953907,
+        5155882,
+        419100,
+        142875
+      ]
+    },
+    {
+      "id": "arrow_053",
+      "type": "arrow",
+      "bbox_emu": [
+        8746693,
+        4632960,
+        164592,
+        128016
+      ],
+      "z_index": 52,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Right Arrow 53"
+    },
+    {
+      "id": "picture_054",
+      "type": "picture",
+      "bbox_emu": [
+        9329928,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 53,
+      "confidence": 1.0,
+      "name": "Picture 54",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_015_Picture_54.png"
+    },
+    {
+      "id": "text_055",
+      "type": "text",
+      "bbox_emu": [
+        8929573,
+        4898136,
+        1129893,
+        201168
+      ],
+      "z_index": 54,
+      "confidence": 1.0,
+      "content": "客户经理特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 55",
+      "content_bbox_emu": [
+        9123044,
+        4934712,
+        742950,
+        128016
+      ]
+    },
+    {
+      "id": "text_056",
+      "type": "text",
+      "bbox_emu": [
+        8929573,
+        5117592,
+        1129893,
+        219456
+      ],
+      "z_index": 55,
+      "confidence": 1.0,
+      "content": "回应与解释",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 56",
+      "content_bbox_emu": [
+        9232582,
+        5155882,
+        523875,
+        142875
+      ]
+    },
+    {
+      "id": "arrow_057",
+      "type": "arrow",
+      "bbox_emu": [
+        10077754,
+        4632960,
+        164592,
+        128016
+      ],
+      "z_index": 56,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Right Arrow 57"
+    },
+    {
+      "id": "picture_058",
+      "type": "picture",
+      "bbox_emu": [
+        10660989,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 57,
+      "confidence": 1.0,
+      "name": "Picture 58",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_016_Picture_58.png"
+    },
+    {
+      "id": "text_059",
+      "type": "text",
+      "bbox_emu": [
+        10260634,
+        4898136,
+        1129893,
+        201168
+      ],
+      "z_index": 58,
+      "confidence": 1.0,
+      "content": "资料特写",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 59",
+      "content_bbox_emu": [
+        10577930,
+        4934712,
+        495300,
+        128016
+      ]
+    },
+    {
+      "id": "text_060",
+      "type": "text",
+      "bbox_emu": [
+        10260634,
+        5117592,
+        1129893,
+        219456
+      ],
+      "z_index": 59,
+      "confidence": 1.0,
+      "content": "展示方案与数据",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 60",
+      "content_bbox_emu": [
+        10458868,
+        5155882,
+        733425,
+        142875
+      ]
+    },
+    {
+      "id": "arrow_061",
+      "type": "arrow",
+      "bbox_emu": [
+        11408816,
+        4632960,
+        164592,
+        128016
+      ],
+      "z_index": 60,
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Right Arrow 61"
+    },
+    {
+      "id": "picture_062",
+      "type": "picture",
+      "bbox_emu": [
+        11992051,
+        4541520,
+        329184,
+        329184
+      ],
+      "z_index": 61,
+      "confidence": 1.0,
+      "name": "Picture 62",
+      "image_path": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\phases\\phase_2_3\\schemas\\G03_images\\img_017_Picture_62.png"
+    },
+    {
+      "id": "text_063",
+      "type": "text",
+      "bbox_emu": [
+        11591696,
+        4898136,
+        1129893,
+        201168
+      ],
+      "z_index": 62,
+      "confidence": 1.0,
+      "content": "全景收尾",
+      "font_size_pt": 10,
+      "font_color": "1A5B8C",
+      "bold": true,
+      "name": "TextBox 63",
+      "content_bbox_emu": [
+        11908992,
+        4934712,
+        495300,
+        128016
+      ]
+    },
+    {
+      "id": "text_064",
+      "type": "text",
+      "bbox_emu": [
+        11591696,
+        5117592,
+        1129893,
+        219456
+      ],
+      "z_index": 63,
+      "confidence": 1.0,
+      "content": "达成共识",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "name": "TextBox 64",
+      "content_bbox_emu": [
+        11947092,
+        5155882,
+        419100,
+        142875
+      ]
+    }
+  ],
+  "relations": [],
+  "page_id": "p1"
+}

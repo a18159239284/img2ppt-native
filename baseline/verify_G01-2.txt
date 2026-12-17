@@ -1,0 +1,39 @@
+# 阶段0 · 任务4.5 Golden Set 基线 · 原版 verify_pptx.py 运行记录
+# 样本名称   : G01-2 · 五位一体商企客户经理能力体系
+# 输入文件   : C:\Users\a1815\WorkBuddy\2026-08-18-20-14-10\outputs\五位一体商企客户经理能力体系.pptx
+# 输入 md5   : 752dad0d4b6044eeb89d9d8c9b106d89
+# 输入大小   : 31811 B
+# 输入修改时间: 2026-08-18 20:25:24
+# 运行命令   : C:\Users\a1815\.workbuddy\binaries\python\versions\3.13.12\python.exe C:\Users\a1815\WorkBuddy\img2ppt-native-v4-dev\verify_pptx.py C:\Users\a1815\WorkBuddy\2026-08-18-20-14-10\outputs\五位一体商企客户经理能力体系.pptx
+# 解释器     : C:\Users\a1815\.workbuddy\binaries\python\versions\3.13.12\python.exe
+# verify 脚本: C:\Users\a1815\WorkBuddy\img2ppt-native-v4-dev\verify_pptx.py (md5=b1f2d14edc72e555134ce84dfa9c8855, 未修改)
+# 运行时间   : 2026-12-13 13:23:57
+# 耗时       : 0.330 s
+#
+# ---------------- BEGIN STDOUT ----------------
+📊 L1 结构统计：slides=1 shapes=1 text=64 pictures=0
+🧩 L5 组件白名单：检测到 3 种 shape_type
+   ✅ TEXT_BOX (17): 40
+   ✅ AUTO_SHAPE (1): 24
+   ✅ GROUP (6): 1
+🖼️  L6 原生覆盖率：Picture 超 30% 页面宽度 0 处（应 0）
+📋 L7 表格结构：未声明 expect-table，跳过
+📦 L9 组层级：含 GroupShape ✅
+🎨 L2 色值白名单：3 种
+   ✅ #232323
+   ✅ #D91820
+   ✅ #FFFFFF
+🧱 L3 容器样式：红色填充 0 处 | 红色边框 11 处
+📐 L4 文本排版：margin 档位 2 种；非左对齐段落 39 处；textbox 64 个
+   margin 抽样：L=91440 R=91440
+
+🟢 校验完成 ✅
+# ----------------- END STDOUT -----------------
+
+# ---------------- BEGIN STDERR ----------------
+
+# ----------------- END STDERR -----------------
+
+# ================= 结果 =================
+# EXIT_CODE = 0
+# 是否成功  = 是

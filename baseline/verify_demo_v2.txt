@@ -1,0 +1,28 @@
+# 阶段0 · 任务4.3 原版 verify_pptx.py 独立运行记录
+# 时间: 2026-12-13 13:22:01
+# 命令: "C:/Users/a1815/.workbuddy/binaries/python/versions/3.13.12/python.exe" verify_pptx.py examples/outputs_demo/demo_v2_红白版.pptx --strict --expect-table
+# 输入 md5: 4644a8714767fc35f895bc25762a6ca8
+# verify_pptx.py md5: b1f2d14edc72e555134ce84dfa9c8855 (未修改)
+--- BEGIN ---
+📊 L1 结构统计：slides=1 shapes=9 text=16 pictures=0
+🧩 L5 组件白名单：检测到 4 种 shape_type
+   ✅ TEXT_BOX (17): 9
+   ✅ AUTO_SHAPE (1): 7
+   ✅ GROUP (6): 4
+   ✅ TABLE (19): 1
+🖼️  L6 原生覆盖率：Picture 超 30% 页面宽度 0 处（应 0）
+📋 L7 表格结构：检测到 Table 类型 ✅
+📦 L9 组层级：含 GroupShape ✅
+🎨 L2 色值白名单：5 种
+   ✅ #232323
+   ✅ #9B0A10
+   ✅ #D91820
+   ✅ #FFF2F2
+   ✅ #FFFFFF
+🧱 L3 容器样式：红色填充 0 处 | 红色边框 3 处
+📐 L4 文本排版：margin 档位 2 种；非左对齐段落 14 处；textbox 16 个
+   margin 抽样：L=91440 R=91440
+
+🟢 校验完成 ✅
+--- END ---
+EXIT_CODE=0

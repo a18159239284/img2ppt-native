@@ -1,0 +1,2965 @@
+{
+  "schema_version": "v4.0",
+  "unit": "emu",
+  "canvas": {
+    "width_emu": 12188952,
+    "height_emu": 6858000,
+    "mode": "custom",
+    "fit_mode": null,
+    "padding_emu": null
+  },
+  "source": {
+    "width_px": 12188952,
+    "height_px": 6858000,
+    "dpi": null,
+    "dpi_basis": "not_applicable",
+    "path": null
+  },
+  "elements": [
+    {
+      "id": "group_001",
+      "type": "composite",
+      "bbox_emu": [
+        194246,
+        162704,
+        11816646,
+        6695295
+      ],
+      "z_index": 0,
+      "confidence": 1.0,
+      "name": "Group_Page1_Full",
+      "children": [
+        "text_002",
+        "round_rect_003",
+        "round_rect_004",
+        "text_005",
+        "text_006",
+        "round_rect_007",
+        "round_rect_008",
+        "round_rect_009",
+        "text_010",
+        "rect_011",
+        "rect_012",
+        "text_013",
+        "text_014",
+        "rect_015",
+        "text_016",
+        "text_017",
+        "rect_018",
+        "rect_019",
+        "text_020",
+        "text_021",
+        "rect_022",
+        "text_023",
+        "text_024",
+        "text_025",
+        "text_026",
+        "round_rect_027",
+        "text_028",
+        "text_029",
+        "arrow_030",
+        "text_031",
+        "text_032",
+        "arrow_033",
+        "text_034",
+        "text_035",
+        "arrow_036",
+        "text_037",
+        "text_038",
+        "round_rect_039",
+        "round_rect_040",
+        "text_041",
+        "rect_042",
+        "rect_043",
+        "text_044",
+        "text_045",
+        "rect_046",
+        "text_047",
+        "text_048",
+        "rect_049",
+        "rect_050",
+        "text_051",
+        "text_052",
+        "rect_053",
+        "text_054",
+        "text_055",
+        "text_056",
+        "arrow_057",
+        "text_058",
+        "rect_059",
+        "rect_060",
+        "text_061",
+        "text_062",
+        "rect_063",
+        "text_064",
+        "text_065",
+        "text_066",
+        "rect_067",
+        "rect_068",
+        "text_069",
+        "text_070",
+        "rect_071",
+        "text_072",
+        "text_073",
+        "text_074",
+        "round_rect_075",
+        "text_076",
+        "text_077",
+        "arrow_078",
+        "text_079",
+        "text_080",
+        "arrow_081",
+        "text_082",
+        "text_083",
+        "arrow_084",
+        "text_085",
+        "text_086",
+        "text_087"
+      ],
+      "layout": "absolute"
+    },
+    {
+      "id": "text_002",
+      "type": "text",
+      "bbox_emu": [
+        372305,
+        178975,
+        10278863,
+        520654
+      ],
+      "z_index": 1,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "1.抓经营｜客户用：流量头号工程-拆弹行动/低价套餐升级行动",
+      "font_size_pt": 20,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 1",
+      "content_bbox_emu": [
+        408881,
+        263089,
+        7134225,
+        352425
+      ]
+    },
+    {
+      "id": "round_rect_003",
+      "type": "round_rect",
+      "bbox_emu": [
+        10829228,
+        162704,
+        1181664,
+        602007
+      ],
+      "z_index": 2,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "FFFFFF",
+      "line": "1A5B8C",
+      "name": "Logo_Box"
+    },
+    {
+      "id": "round_rect_004",
+      "type": "round_rect",
+      "bbox_emu": [
+        10893977,
+        227786,
+        226620,
+        227786
+      ],
+      "z_index": 3,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "Logo_Mark"
+    },
+    {
+      "id": "text_005",
+      "type": "text",
+      "bbox_emu": [
+        10893977,
+        227786,
+        226620,
+        227786
+      ],
+      "z_index": 4,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "M",
+      "font_size_pt": 14,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 4",
+      "content_bbox_emu": [
+        10916799,
+        227786,
+        180975,
+        227786
+      ]
+    },
+    {
+      "id": "text_006",
+      "type": "text",
+      "bbox_emu": [
+        11169159,
+        244056,
+        809359,
+        471843
+      ],
+      "z_index": 5,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "中国移动\nChina Mobile",
+      "font_size_pt": 13,
+      "font_color": "0C3552",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "中国移动",
+          "size_pt": 13.0,
+          "bold": true,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "\n",
+          "size_pt": 6.0,
+          "bold": false,
+          "color": "232323",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "China Mobile",
+          "size_pt": 9.0,
+          "bold": false,
+          "color": "1A5B8C",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 5",
+      "content_bbox_emu": [
+        11169159,
+        244056,
+        809359,
+        471843
+      ]
+    },
+    {
+      "id": "round_rect_007",
+      "type": "round_rect",
+      "bbox_emu": [
+        194246,
+        846064,
+        11776178,
+        471843
+      ],
+      "z_index": 6,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "围绕高价值高危、低价值高潜两大客群，组织拆弹行动2.0，加强低价套餐客户运营，实现稳客户、促用量、提价值",
+      "font_size_pt": 14,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 45720,
+        "bottom": 45720
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "fill": "1A5B8C",
+      "line_width_pt": 0.0,
+      "name": "Header_MainBanner",
+      "content_bbox_emu": [
+        1519860,
+        958160,
+        9124950,
+        247650
+      ]
+    },
+    {
+      "id": "round_rect_008",
+      "type": "round_rect",
+      "bbox_emu": [
+        242807,
+        1464341,
+        5811200,
+        520654
+      ],
+      "z_index": 7,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "高价值高危客群：解决“价值不稳”问题",
+      "font_size_pt": 15,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 45720,
+        "bottom": 45720
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "fill": "D91820",
+      "line_width_pt": 0.0,
+      "name": "Header_Left_Red",
+      "content_bbox_emu": [
+        1433907,
+        1591318,
+        3429000,
+        266700
+      ]
+    },
+    {
+      "id": "round_rect_009",
+      "type": "round_rect",
+      "bbox_emu": [
+        242807,
+        2115160,
+        5811200,
+        2033807
+      ],
+      "z_index": 8,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "FFFFFF",
+      "line": "1A5B8C",
+      "name": "Card_Left_Top"
+    },
+    {
+      "id": "text_010",
+      "type": "text",
+      "bbox_emu": [
+        323743,
+        2163971,
+        5649328,
+        244056
+      ],
+      "z_index": 9,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "全球通客户是收入的压舱石，但价值流失问题突出",
+      "font_size_pt": 11,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 9",
+      "content_bbox_emu": [
+        1576782,
+        2200547,
+        3143250,
+        170904
+      ]
+    },
+    {
+      "id": "rect_011",
+      "type": "rect",
+      "bbox_emu": [
+        388492,
+        3756589,
+        1740122,
+        9144
+      ],
+      "z_index": 10,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_012",
+      "type": "rect",
+      "bbox_emu": [
+        388492,
+        3399191,
+        851773,
+        357398
+      ],
+      "z_index": 11,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_013",
+      "type": "text",
+      "bbox_emu": [
+        342772,
+        3234599,
+        943213,
+        182880
+      ],
+      "z_index": 12,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "19.2",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 12",
+      "content_bbox_emu": [
+        685791,
+        3271175,
+        257175,
+        109728
+      ]
+    },
+    {
+      "id": "text_014",
+      "type": "text",
+      "bbox_emu": [
+        342772,
+        3774877,
+        943213,
+        164592
+      ],
+      "z_index": 13,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "客户占比",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 13",
+      "content_bbox_emu": [
+        604828,
+        3811453,
+        419100,
+        91440
+      ]
+    },
+    {
+      "id": "rect_015",
+      "type": "rect",
+      "bbox_emu": [
+        1276841,
+        2814696,
+        851773,
+        941893
+      ],
+      "z_index": 14,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_016",
+      "type": "text",
+      "bbox_emu": [
+        1231121,
+        2650104,
+        943213,
+        182880
+      ],
+      "z_index": 15,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "50.6",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 15",
+      "content_bbox_emu": [
+        1574140,
+        2686680,
+        257175,
+        109728
+      ]
+    },
+    {
+      "id": "text_017",
+      "type": "text",
+      "bbox_emu": [
+        1231121,
+        3774877,
+        943213,
+        164592
+      ],
+      "z_index": 16,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "收入占比",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 16",
+      "content_bbox_emu": [
+        1493177,
+        3811453,
+        419100,
+        91440
+      ]
+    },
+    {
+      "id": "rect_018",
+      "type": "rect",
+      "bbox_emu": [
+        2225738,
+        3756589,
+        1740122,
+        9144
+      ],
+      "z_index": 17,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_019",
+      "type": "rect",
+      "bbox_emu": [
+        2225738,
+        2739222,
+        851773,
+        1017366
+      ],
+      "z_index": 18,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_020",
+      "type": "text",
+      "bbox_emu": [
+        2180018,
+        2574630,
+        943213,
+        182880
+      ],
+      "z_index": 19,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "100.2",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 19",
+      "content_bbox_emu": [
+        2484937,
+        2611206,
+        333375,
+        109728
+      ]
+    },
+    {
+      "id": "text_021",
+      "type": "text",
+      "bbox_emu": [
+        2180018,
+        3774877,
+        943213,
+        164592
+      ],
+      "z_index": 20,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "2025.06",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 20",
+      "content_bbox_emu": [
+        2465887,
+        3811453,
+        371475,
+        91440
+      ]
+    },
+    {
+      "id": "rect_022",
+      "type": "rect",
+      "bbox_emu": [
+        3114087,
+        2791004,
+        851773,
+        965584
+      ],
+      "z_index": 21,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_023",
+      "type": "text",
+      "bbox_emu": [
+        3068367,
+        2626412,
+        943213,
+        182880
+      ],
+      "z_index": 22,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "95.1",
+      "font_size_pt": 10,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 22",
+      "content_bbox_emu": [
+        3411386,
+        2662988,
+        257175,
+        109728
+      ]
+    },
+    {
+      "id": "text_024",
+      "type": "text",
+      "bbox_emu": [
+        3068367,
+        3774877,
+        943213,
+        164592
+      ],
+      "z_index": 23,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "2026.06",
+      "font_size_pt": 8,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 23",
+      "content_bbox_emu": [
+        3354236,
+        3811453,
+        371475,
+        91440
+      ]
+    },
+    {
+      "id": "text_025",
+      "type": "text",
+      "bbox_emu": [
+        4062984,
+        2643950,
+        1877713,
+        894875
+      ],
+      "z_index": 24,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "1.15亿客户数25年价值下降\n717.5万客户“一降到底”",
+      "font_size_pt": 14,
+      "font_color": "D91820",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "1.15亿",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "客户数25年价值下降\n",
+          "size_pt": 10.0,
+          "bold": false,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "717.5万",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "客户",
+          "size_pt": 10.0,
+          "bold": false,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "“一降到底”",
+          "size_pt": 10.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 18288,
+        "right": 18288,
+        "top": 18288,
+        "bottom": 18288
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 24",
+      "content_bbox_emu": [
+        4081272,
+        2662238,
+        1841137,
+        858299
+      ]
+    },
+    {
+      "id": "text_026",
+      "type": "text",
+      "bbox_emu": [
+        4062984,
+        3620177,
+        1877713,
+        325409
+      ],
+      "z_index": 25,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "注：一降到底为25年客户较24年下降10%以上",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 25",
+      "content_bbox_emu": [
+        4099560,
+        3720969,
+        1733550,
+        123825
+      ]
+    },
+    {
+      "id": "round_rect_027",
+      "type": "round_rect",
+      "bbox_emu": [
+        242807,
+        4311672,
+        5811200,
+        357950
+      ],
+      "z_index": 26,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "组织拆弹行动2.0",
+      "font_size_pt": 13,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 45720,
+        "bottom": 45720
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "fill": "1A5B8C",
+      "line_width_pt": 0.0,
+      "name": "Header_Left_Blue2",
+      "content_bbox_emu": [
+        2548332,
+        4381109,
+        1200150,
+        219075
+      ]
+    },
+    {
+      "id": "text_028",
+      "type": "text",
+      "bbox_emu": [
+        242807,
+        4799786,
+        5811200,
+        244056
+      ],
+      "z_index": 27,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "2665.7万全球通高危客户",
+      "font_size_pt": 14,
+      "font_color": "D91820",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "2665.7万",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "全球通高危客户",
+          "size_pt": 11.0,
+          "bold": true,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 18288,
+        "right": 18288,
+        "top": 18288,
+        "bottom": 18288
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 27",
+      "content_bbox_emu": [
+        2138757,
+        4818074,
+        2019300,
+        207480
+      ]
+    },
+    {
+      "id": "text_029",
+      "type": "text",
+      "bbox_emu": [
+        242807,
+        5092654,
+        1893900,
+        244056
+      ],
+      "z_index": 28,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "饱和度>80%",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 28",
+      "content_bbox_emu": [
+        823044,
+        5129230,
+        733425,
+        170904
+      ]
+    },
+    {
+      "id": "arrow_030",
+      "type": "arrow",
+      "bbox_emu": [
+        1188948,
+        5352982,
+        1618,
+        162704
+      ],
+      "z_index": 29,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "LeftBranch_Arrow_0"
+    },
+    {
+      "id": "text_031",
+      "type": "text",
+      "bbox_emu": [
+        242807,
+        5548227,
+        1893900,
+        764711
+      ],
+      "z_index": 30,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "主推套餐升档\n次推平档扩容",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 30",
+      "content_bbox_emu": [
+        465857,
+        5768657,
+        1447800,
+        323850
+      ]
+    },
+    {
+      "id": "text_032",
+      "type": "text",
+      "bbox_emu": [
+        2201457,
+        5092654,
+        1893900,
+        244056
+      ],
+      "z_index": 31,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "饱和度<30%",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 31",
+      "content_bbox_emu": [
+        2781694,
+        5129230,
+        733425,
+        170904
+      ]
+    },
+    {
+      "id": "arrow_033",
+      "type": "arrow",
+      "bbox_emu": [
+        3147598,
+        5352982,
+        1618,
+        162704
+      ],
+      "z_index": 32,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "LeftBranch_Arrow_1"
+    },
+    {
+      "id": "text_034",
+      "type": "text",
+      "bbox_emu": [
+        2201457,
+        5548227,
+        1893900,
+        764711
+      ],
+      "z_index": 33,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "主推手机/硬件合约\n次推权益应用",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 33",
+      "content_bbox_emu": [
+        2286394,
+        5768657,
+        1724025,
+        323850
+      ]
+    },
+    {
+      "id": "text_035",
+      "type": "text",
+      "bbox_emu": [
+        4160107,
+        5092654,
+        1893900,
+        244056
+      ],
+      "z_index": 34,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "宽带未融合",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 34",
+      "content_bbox_emu": [
+        4797494,
+        5129230,
+        619125,
+        170904
+      ]
+    },
+    {
+      "id": "arrow_036",
+      "type": "arrow",
+      "bbox_emu": [
+        5106248,
+        5352982,
+        1618,
+        162704
+      ],
+      "z_index": 35,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "LeftBranch_Arrow_2"
+    },
+    {
+      "id": "text_037",
+      "type": "text",
+      "bbox_emu": [
+        4160107,
+        5548227,
+        1893900,
+        764711
+      ],
+      "z_index": 36,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "主推宽带+FTTR\n+家庭硬件",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 36",
+      "content_bbox_emu": [
+        4392682,
+        5768657,
+        1428750,
+        323850
+      ]
+    },
+    {
+      "id": "text_038",
+      "type": "text",
+      "bbox_emu": [
+        242807,
+        6467508,
+        5811200,
+        227786
+      ],
+      "z_index": 37,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "目标：9月底前目标客群拆弹率80%",
+      "font_size_pt": 13,
+      "font_color": "232323",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "目标：",
+          "size_pt": 12.0,
+          "bold": true,
+          "color": "232323",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "9月底前目标客群拆弹率",
+          "size_pt": 12.0,
+          "bold": true,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "80%",
+          "size_pt": 13.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 18288,
+        "right": 18288,
+        "top": 18288,
+        "bottom": 18288
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 37",
+      "content_bbox_emu": [
+        1881582,
+        6485796,
+        2533650,
+        191210
+      ]
+    },
+    {
+      "id": "round_rect_039",
+      "type": "round_rect",
+      "bbox_emu": [
+        6151131,
+        1464341,
+        5795013,
+        520654
+      ],
+      "z_index": 38,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "低价值高潜客群：解决“价值不高”问题",
+      "font_size_pt": 15,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 45720,
+        "bottom": 45720
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "fill": "1A5B8C",
+      "line_width_pt": 0.0,
+      "name": "Header_Right_Blue",
+      "content_bbox_emu": [
+        7334137,
+        1591318,
+        3429000,
+        266700
+      ]
+    },
+    {
+      "id": "round_rect_040",
+      "type": "round_rect",
+      "bbox_emu": [
+        6151131,
+        2115160,
+        5795013,
+        2033807
+      ],
+      "z_index": 39,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "FFFFFF",
+      "line": "1A5B8C",
+      "name": "Card_Right_Top"
+    },
+    {
+      "id": "text_041",
+      "type": "text",
+      "bbox_emu": [
+        6232067,
+        2163971,
+        5633141,
+        244056
+      ],
+      "z_index": 40,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "低价套餐客户是“价值洼地”，更是“增长要地”",
+      "font_size_pt": 11,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 40",
+      "content_bbox_emu": [
+        7477012,
+        2200547,
+        3143250,
+        170904
+      ]
+    },
+    {
+      "id": "rect_042",
+      "type": "rect",
+      "bbox_emu": [
+        6296815,
+        3187123,
+        1335442,
+        9144
+      ],
+      "z_index": 41,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_043",
+      "type": "rect",
+      "bbox_emu": [
+        6296815,
+        3068884,
+        649433,
+        118239
+      ],
+      "z_index": 42,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_044",
+      "type": "text",
+      "bbox_emu": [
+        6251095,
+        2904292,
+        740873,
+        182880
+      ],
+      "z_index": 43,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "5.4",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 43",
+      "content_bbox_emu": [
+        6540569,
+        2940868,
+        161925,
+        109728
+      ]
+    },
+    {
+      "id": "text_045",
+      "type": "text",
+      "bbox_emu": [
+        6251095,
+        3205411,
+        740873,
+        164592
+      ],
+      "z_index": 44,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "DOU(GB)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 44",
+      "content_bbox_emu": [
+        6431031,
+        3241987,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "rect_046",
+      "type": "rect",
+      "bbox_emu": [
+        6982825,
+        2768907,
+        649433,
+        418216
+      ],
+      "z_index": 45,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_047",
+      "type": "text",
+      "bbox_emu": [
+        6937105,
+        2604315,
+        740873,
+        182880
+      ],
+      "z_index": 46,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "19.1",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 46",
+      "content_bbox_emu": [
+        7193241,
+        2640891,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_048",
+      "type": "text",
+      "bbox_emu": [
+        6937105,
+        3205411,
+        740873,
+        164592
+      ],
+      "z_index": 47,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "DOU(GB)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 47",
+      "content_bbox_emu": [
+        7117041,
+        3241987,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "rect_049",
+      "type": "rect",
+      "bbox_emu": [
+        6296815,
+        4326055,
+        1335442,
+        9144
+      ],
+      "z_index": 48,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_050",
+      "type": "rect",
+      "bbox_emu": [
+        6296815,
+        4148360,
+        649433,
+        177695
+      ],
+      "z_index": 49,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_051",
+      "type": "text",
+      "bbox_emu": [
+        6251095,
+        3983768,
+        740873,
+        182880
+      ],
+      "z_index": 50,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "21.1",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 50",
+      "content_bbox_emu": [
+        6507231,
+        4020344,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_052",
+      "type": "text",
+      "bbox_emu": [
+        6251095,
+        4344343,
+        740873,
+        164592
+      ],
+      "z_index": 51,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "ARPU(元)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 51",
+      "content_bbox_emu": [
+        6431031,
+        4380919,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "rect_053",
+      "type": "rect",
+      "bbox_emu": [
+        6982825,
+        3830023,
+        649433,
+        496031
+      ],
+      "z_index": 52,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_054",
+      "type": "text",
+      "bbox_emu": [
+        6937105,
+        3665431,
+        740873,
+        182880
+      ],
+      "z_index": 53,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "58.9",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 53",
+      "content_bbox_emu": [
+        7193241,
+        3702007,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_055",
+      "type": "text",
+      "bbox_emu": [
+        6937105,
+        4344343,
+        740873,
+        164592
+      ],
+      "z_index": 54,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "ARPU(元)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 54",
+      "content_bbox_emu": [
+        7117041,
+        4380919,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "text_056",
+      "type": "text",
+      "bbox_emu": [
+        6296815,
+        2399893,
+        2768009,
+        65081
+      ],
+      "z_index": 55,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "低价套餐用户量、价值远低于大网客户",
+      "font_size_pt": 8,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 9144,
+        "right": 9144,
+        "top": 9144,
+        "bottom": 9144
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 55",
+      "content_bbox_emu": [
+        6790232,
+        2409037,
+        1781175,
+        46793
+      ]
+    },
+    {
+      "id": "arrow_057",
+      "type": "arrow",
+      "bbox_emu": [
+        7697007,
+        2928683,
+        323743,
+        130163
+      ],
+      "z_index": 56,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "RightChart_Arrow"
+    },
+    {
+      "id": "text_058",
+      "type": "text",
+      "bbox_emu": [
+        8085500,
+        2399893,
+        2768009,
+        65081
+      ],
+      "z_index": 57,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "运营后客户用量、价值快速提升",
+      "font_size_pt": 8,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 9144,
+        "right": 9144,
+        "top": 9144,
+        "bottom": 9144
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 57",
+      "content_bbox_emu": [
+        8736079,
+        2409037,
+        1466850,
+        46793
+      ]
+    },
+    {
+      "id": "rect_059",
+      "type": "rect",
+      "bbox_emu": [
+        8085500,
+        3187123,
+        1335442,
+        9144
+      ],
+      "z_index": 58,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_060",
+      "type": "rect",
+      "bbox_emu": [
+        8085500,
+        2992490,
+        649433,
+        194632
+      ],
+      "z_index": 59,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_061",
+      "type": "text",
+      "bbox_emu": [
+        8039780,
+        2827898,
+        740873,
+        182880
+      ],
+      "z_index": 60,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "6.4",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 60",
+      "content_bbox_emu": [
+        8329254,
+        2864474,
+        161925,
+        109728
+      ]
+    },
+    {
+      "id": "text_062",
+      "type": "text",
+      "bbox_emu": [
+        8039780,
+        3205411,
+        740873,
+        164592
+      ],
+      "z_index": 61,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "DOU(GB)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 61",
+      "content_bbox_emu": [
+        8219716,
+        3241987,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "rect_063",
+      "type": "rect",
+      "bbox_emu": [
+        8771509,
+        2727912,
+        649433,
+        459210
+      ],
+      "z_index": 62,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_064",
+      "type": "text",
+      "bbox_emu": [
+        8725789,
+        2563320,
+        740873,
+        182880
+      ],
+      "z_index": 63,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "15.1",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 63",
+      "content_bbox_emu": [
+        8981925,
+        2599896,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_065",
+      "type": "text",
+      "bbox_emu": [
+        8725789,
+        3205411,
+        740873,
+        164592
+      ],
+      "z_index": 64,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "DOU(GB)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 64",
+      "content_bbox_emu": [
+        8905725,
+        3241987,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "text_066",
+      "type": "text",
+      "bbox_emu": [
+        8975795,
+        2489380,
+        445147,
+        113893
+      ],
+      "z_index": 65,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "+8.7GB",
+      "font_size_pt": 8,
+      "font_color": "D91820",
+      "bold": true,
+      "margin_emu": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 65",
+      "content_bbox_emu": [
+        9058992,
+        2489380,
+        361950,
+        113893
+      ]
+    },
+    {
+      "id": "rect_067",
+      "type": "rect",
+      "bbox_emu": [
+        8085500,
+        4326055,
+        1335442,
+        9144
+      ],
+      "z_index": 66,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "bar_baseline"
+    },
+    {
+      "id": "rect_068",
+      "type": "rect",
+      "bbox_emu": [
+        8085500,
+        3994485,
+        649433,
+        331570
+      ],
+      "z_index": 67,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "1A5B8C",
+      "name": "bar_0"
+    },
+    {
+      "id": "text_069",
+      "type": "text",
+      "bbox_emu": [
+        8039780,
+        3829893,
+        740873,
+        182880
+      ],
+      "z_index": 68,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "21.2",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 68",
+      "content_bbox_emu": [
+        8295916,
+        3866469,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_070",
+      "type": "text",
+      "bbox_emu": [
+        8039780,
+        4344343,
+        740873,
+        164592
+      ],
+      "z_index": 69,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "ARPU(元)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 69",
+      "content_bbox_emu": [
+        8219716,
+        4380919,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "rect_071",
+      "type": "rect",
+      "bbox_emu": [
+        8771509,
+        3836520,
+        649433,
+        489535
+      ],
+      "z_index": 70,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "D91820",
+      "name": "bar_1"
+    },
+    {
+      "id": "text_072",
+      "type": "text",
+      "bbox_emu": [
+        8725789,
+        3671928,
+        740873,
+        182880
+      ],
+      "z_index": 71,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "31.3",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 71",
+      "content_bbox_emu": [
+        8981925,
+        3708504,
+        228600,
+        109728
+      ]
+    },
+    {
+      "id": "text_073",
+      "type": "text",
+      "bbox_emu": [
+        8725789,
+        4344343,
+        740873,
+        164592
+      ],
+      "z_index": 72,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "ARPU(元)",
+      "font_size_pt": 7,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 72",
+      "content_bbox_emu": [
+        8905725,
+        4380919,
+        381000,
+        91440
+      ]
+    },
+    {
+      "id": "text_074",
+      "type": "text",
+      "bbox_emu": [
+        8975795,
+        3530690,
+        445147,
+        113893
+      ],
+      "z_index": 73,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "+10.1元",
+      "font_size_pt": 8,
+      "font_color": "D91820",
+      "bold": true,
+      "margin_emu": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 73",
+      "content_bbox_emu": [
+        9039942,
+        3530690,
+        381000,
+        113893
+      ]
+    },
+    {
+      "id": "round_rect_075",
+      "type": "round_rect",
+      "bbox_emu": [
+        6151131,
+        4311672,
+        5795013,
+        357950
+      ],
+      "z_index": 74,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "低价套餐回家行动",
+      "font_size_pt": 13,
+      "font_color": "FFFFFF",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 45720,
+        "bottom": 45720
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "fill": "1A5B8C",
+      "line_width_pt": 0.0,
+      "name": "Header_Right_Blue2",
+      "content_bbox_emu": [
+        8400937,
+        4381109,
+        1295400,
+        219075
+      ]
+    },
+    {
+      "id": "text_076",
+      "type": "text",
+      "bbox_emu": [
+        6151131,
+        4799786,
+        5795013,
+        244056
+      ],
+      "z_index": 75,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "1.6亿可运营低价套餐客户",
+      "font_size_pt": 14,
+      "font_color": "D91820",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "1.6亿",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "可运营低价套餐客户",
+          "size_pt": 11.0,
+          "bold": true,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 18288,
+        "right": 18288,
+        "top": 18288,
+        "bottom": 18288
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 75",
+      "content_bbox_emu": [
+        8015175,
+        4818074,
+        2066925,
+        207480
+      ]
+    },
+    {
+      "id": "text_077",
+      "type": "text",
+      "bbox_emu": [
+        6151131,
+        5092654,
+        1888505,
+        406761
+      ],
+      "z_index": 76,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "5394万\n异网融合分流",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 76",
+      "content_bbox_emu": [
+        6466733,
+        5129230,
+        1257300,
+        333609
+      ]
+    },
+    {
+      "id": "arrow_078",
+      "type": "arrow",
+      "bbox_emu": [
+        7094574,
+        5515686,
+        1618,
+        162704
+      ],
+      "z_index": 77,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "RightBranch_Arrow_0"
+    },
+    {
+      "id": "text_079",
+      "type": "text",
+      "bbox_emu": [
+        6151131,
+        5710932,
+        1888505,
+        602007
+      ],
+      "z_index": 78,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "宽带融合套餐\n硬件合约赢回",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 78",
+      "content_bbox_emu": [
+        6371483,
+        5850010,
+        1447800,
+        323850
+      ]
+    },
+    {
+      "id": "text_080",
+      "type": "text",
+      "bbox_emu": [
+        8104385,
+        5092654,
+        1888505,
+        406761
+      ],
+      "z_index": 79,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "2304万\n大流量卡分流",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 79",
+      "content_bbox_emu": [
+        8419987,
+        5129230,
+        1257300,
+        333609
+      ]
+    },
+    {
+      "id": "arrow_081",
+      "type": "arrow",
+      "bbox_emu": [
+        9047828,
+        5515686,
+        1618,
+        162704
+      ],
+      "z_index": 80,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "RightBranch_Arrow_1"
+    },
+    {
+      "id": "text_082",
+      "type": "text",
+      "bbox_emu": [
+        8104385,
+        5710932,
+        1888505,
+        602007
+      ],
+      "z_index": 81,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "大流量资费\n对位赢回",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 81",
+      "content_bbox_emu": [
+        8496187,
+        5850010,
+        1104900,
+        323850
+      ]
+    },
+    {
+      "id": "text_083",
+      "type": "text",
+      "bbox_emu": [
+        10057639,
+        5092654,
+        1888505,
+        406761
+      ],
+      "z_index": 82,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "8601万\n疑似低需求客户",
+      "font_size_pt": 10,
+      "font_color": "0C3552",
+      "bold": true,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 82",
+      "content_bbox_emu": [
+        10311329,
+        5129230,
+        1381125,
+        333609
+      ]
+    },
+    {
+      "id": "arrow_084",
+      "type": "arrow",
+      "bbox_emu": [
+        11001082,
+        5515686,
+        1618,
+        162704
+      ],
+      "z_index": 83,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "fill": "5F5F5F",
+      "name": "RightBranch_Arrow_2"
+    },
+    {
+      "id": "text_085",
+      "type": "text",
+      "bbox_emu": [
+        10057639,
+        5710932,
+        1888505,
+        602007
+      ],
+      "z_index": 84,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "百G包流量激发\n升档享优惠",
+      "font_size_pt": 9,
+      "font_color": "232323",
+      "bold": false,
+      "margin_emu": {
+        "left": 36576,
+        "right": 36576,
+        "top": 36576,
+        "bottom": 36576
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "top",
+      "name": "TextBox 84",
+      "content_bbox_emu": [
+        10292279,
+        5850010,
+        1419225,
+        323850
+      ]
+    },
+    {
+      "id": "text_086",
+      "type": "text",
+      "bbox_emu": [
+        6151131,
+        6467508,
+        5795013,
+        227786
+      ],
+      "z_index": 85,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "目标：全年目标客群赢回10%",
+      "font_size_pt": 13,
+      "font_color": "232323",
+      "bold": true,
+      "rich_runs": [
+        {
+          "text": "目标：",
+          "size_pt": 12.0,
+          "bold": true,
+          "color": "232323",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "全年目标客群赢回",
+          "size_pt": 12.0,
+          "bold": true,
+          "color": "0C3552",
+          "font_name": "Microsoft YaHei"
+        },
+        {
+          "text": "10%",
+          "size_pt": 13.0,
+          "bold": true,
+          "color": "D91820",
+          "font_name": "Microsoft YaHei"
+        }
+      ],
+      "margin_emu": {
+        "left": 18288,
+        "right": 18288,
+        "top": 18288,
+        "bottom": 18288
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 85",
+      "content_bbox_emu": [
+        7991362,
+        6485796,
+        2114550,
+        191210
+      ]
+    },
+    {
+      "id": "text_087",
+      "type": "text",
+      "bbox_emu": [
+        242807,
+        6776647,
+        11735710,
+        81352
+      ],
+      "z_index": 86,
+      "parent_id": "group_001",
+      "confidence": 1.0,
+      "content": "数据来源：中国移动经营分析系统；全球通高危客户定义为连续3个月ARPU下降超20%且当前套餐为高价值档位；低价套餐指月费≤30元档位。",
+      "font_size_pt": 6,
+      "font_color": "5F5F5F",
+      "bold": false,
+      "margin_emu": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "line_spacing": 1.18,
+      "vertical_anchor": "middle",
+      "name": "TextBox 86",
+      "content_bbox_emu": [
+        242807,
+        6776647,
+        4838700,
+        81352
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_002"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_003"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_004"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_005"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_006"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_007"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_008"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_009"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_010"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_011"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_012"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_013"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_014"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_015"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_016"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_017"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_018"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_019"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_020"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_021"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_022"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_023"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_024"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_025"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_026"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_027"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_028"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_029"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_030"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_031"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_032"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_033"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_034"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_035"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_036"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_037"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_038"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_039"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_040"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_041"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_042"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_043"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_044"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_045"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_046"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_047"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_048"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_049"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_050"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_051"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_052"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_053"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_054"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_055"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_056"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_057"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_058"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_059"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_060"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_061"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_062"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_063"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_064"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_065"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_066"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_067"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_068"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_069"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_070"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "rect_071"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_072"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_073"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_074"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "round_rect_075"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_076"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_077"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_078"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_079"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_080"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_081"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_082"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_083"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "arrow_084"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_085"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_086"
+    },
+    {
+      "type": "contains",
+      "from": "group_001",
+      "to": "text_087"
+    }
+  ],
+  "page_id": "p1"
+}

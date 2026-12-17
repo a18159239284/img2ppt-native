@@ -1,0 +1,84 @@
+{
+  "archived_at": "2026-12-13 13:44:28",
+  "reason": "DeepSeek 复查报告 P2-1：原件原位于会话工作区（可清理目录），归档进开发副本以保证阶段1 回归测试有稳定输入源",
+  "target_dir": "C:\\Users\\a1815\\WorkBuddy\\img2ppt-native-v4-dev\\baseline\\golden_set",
+  "records": [
+    {
+      "sample": "G01-1",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-18-20-14-10/outputs/三梯队分层培养详情.pptx",
+      "archived_as": "G01-1__三梯队分层培养详情.pptx",
+      "size": 32265,
+      "md5_source": "649d614d28f4a9259acc472996a1cdcf",
+      "md5_copy": "649d614d28f4a9259acc472996a1cdcf",
+      "copy_ok": true,
+      "source_mtime": "2026-08-18 21:59:25"
+    },
+    {
+      "sample": "G01-2",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-18-20-14-10/outputs/五位一体商企客户经理能力体系.pptx",
+      "archived_as": "G01-2__五位一体商企客户经理能力体系.pptx",
+      "size": 31811,
+      "md5_source": "752dad0d4b6044eeb89d9d8c9b106d89",
+      "md5_copy": "752dad0d4b6044eeb89d9d8c9b106d89",
+      "copy_ok": true,
+      "source_mtime": "2026-08-18 20:25:24"
+    },
+    {
+      "sample": "G01-3",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-18-20-14-10/outputs/商企商户铁军标准作业主题.pptx",
+      "archived_as": "G01-3__商企商户铁军标准作业主题.pptx",
+      "size": 31828,
+      "md5_source": "ac6df7944ef6f5b384b9aa08f5762cbe",
+      "md5_copy": "ac6df7944ef6f5b384b9aa08f5762cbe",
+      "copy_ok": true,
+      "source_mtime": "2026-08-18 21:37:59"
+    },
+    {
+      "sample": "G01-4",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-18-20-14-10/outputs/福州联通商企商户铁军培养方案.pptx",
+      "archived_as": "G01-4__福州联通商企商户铁军培养方案.pptx",
+      "size": 35729,
+      "md5_source": "9b85d52a4076b6ebcb82813722a1b41e",
+      "md5_copy": "9b85d52a4076b6ebcb82813722a1b41e",
+      "copy_ok": true,
+      "source_mtime": "2026-08-18 20:39:00"
+    },
+    {
+      "sample": "G02",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-29-11-02-15/output/抓经营_客户用.pptx",
+      "archived_as": "G02__抓经营_客户用.pptx",
+      "size": 32534,
+      "md5_source": "7820686233b33d5501fae2aaa319989b",
+      "md5_copy": "7820686233b33d5501fae2aaa319989b",
+      "copy_ok": true,
+      "source_mtime": "2026-08-29 11:11:09"
+    },
+    {
+      "sample": "G03",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-09-20-31-45/lens-type-ppt/output/lens_type.pptx",
+      "archived_as": "G03__lens_type.pptx",
+      "size": 416798,
+      "md5_source": "0e7f2a1b1c7925d886dc55e72f6cdf0f",
+      "md5_copy": "0e7f2a1b1c7925d886dc55e72f6cdf0f",
+      "copy_ok": true,
+      "source_mtime": "2026-08-09 20:40:43"
+    },
+    {
+      "sample": "G04",
+      "status": "OK",
+      "source": "C:/Users/a1815/WorkBuddy/2026-08-25-07-44-31/talent_flywheel.pptx",
+      "archived_as": "G04__talent_flywheel.pptx",
+      "size": 30818,
+      "md5_source": "b4dba03e67181e9890bf94f65c1fceed",
+      "md5_copy": "b4dba03e67181e9890bf94f65c1fceed",
+      "copy_ok": true,
+      "source_mtime": "2026-08-25 07:52:50"
+    }
+  ]
+}
